@@ -1,0 +1,13 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_screen_background" />
+    <item android:gravity="center">
+        <layer-list>
+            <item android:drawable="@drawable/launch_logo_bg" />
+            <item
+                android:drawable="@mipmap/ic_launcher"
+                android:gravity="center"
+                android:height="96dp"
+                android:width="96dp" />
+        </layer-list>
+    </item>
+</layer-list>
